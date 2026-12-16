@@ -17,7 +17,6 @@ These Project are to establish the end-to-end ISMS standard and governing of Org
 - <b>Mitra Att&ck</b>
 
 <h2>Governance Policy and Document </h2>
-<b>Complaince structure </b>
 - <b>Cross-Mapping:https://d.docs.live.net/AF641F9A61C7E68B/Documents/GV-Cross%20%20Mappong.xlsx</b> 
 <br>
 - <b>Context Document GRC.docxt</b>
@@ -28,6 +27,7 @@ These Project are to establish the end-to-end ISMS standard and governing of Org
  
 <h2>SOA Statement of Applicability</h2>
 - <b>SOA:https://d.docs.live.net/af641f9a61c7e68b/Documents/SOA%20(Statement%20of%20Applicablility).xlsx</b>
+<br />
 - <b>Top Level Policy.docx</b>
 <br>
 - <b>Foundation Document For SOA.docx</b>
