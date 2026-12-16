@@ -8,37 +8,43 @@ These Project are to establish the end-to-end ISMS standard and governing of Org
 
 <h2>Safegaud controls, Statue and Standard</h2>
 
-- <b>ISO/IEC27001</b>
+- <b>ISO/IEC27001 (Information Security Mangement Systems)</b>
 - <b>SOC 2 Trust Service Criteria</b>
 - <b>NIST 2.0 CFS Cybersecurity Framework</b>
-- <b>PCI-DSS</b>
-- <b>GDPR</b>
+- <b>PCI-DSS v.4</b>
+- <b>GDPR (General Data Protection Regulation</b>
 - <b>CIS Control v8</b>
 - <b>Mitra Att&ck</b>
 
 <h2>Governance Policy and Document </h2>
+<b>Complaince structure </b>
 - <b>Cross-Mapping:https://d.docs.live.net/AF641F9A61C7E68B/Documents/GV-Cross%20%20Mappong.xlsx</b> 
 <br>
-- <b>Context Document</b>
+- <b>Context Document GRC.docxt</b>
 <br>
-- <b>Executive Risk Policy</b>
+- <b>Executive Risk Policy.docx</b>
 <br>
-- <b>Governance Policy
+- <b>Governance Policy.docx</b>
  
 <h2>SOA Statement of Applicability</h2>
 - <b>SOA:https://d.docs.live.net/af641f9a61c7e68b/Documents/SOA%20(Statement%20of%20Applicablility).xlsx</b>
+- <b>Top Level Policy.docx</b>
 <br>
-- <b>Top Level Policy</b>
+- <b>Foundation Document For SOA.docx</b>
 <br>
-- <b>Foundation Document For SOA</b>
-<br>
+<br />
 <h2>Risk Visual Dashboard</h2>
-- <b>Risk Management</b>
+- <b>Risk presentation Dashboard.pbix</b>
+<br />
+<br />
+<h2>Risk Methodology</h2>
+Risk Management.xlsx
 <br>
+<br />
 <h2>Task Monitoring Ticketing (Jira)</h2>
 - <b>https://mogolatshepo302-1794073930027.atlassian.net/jira/software/projects/KAN/list?jql=project+%3D+KAN+ORDER+BY+cf%5B10019%5D+ASC</b>
 <br>
-- <b>GRC & Remidation</b>
+- <b>GRC & Remidiation-List-Jira.html</b>
 <br>
 <h2>Environments Used </h2>
 
@@ -46,10 +52,8 @@ These Project are to establish the end-to-end ISMS standard and governing of Org
 - <b>Microsoft Word</b>
 - <b>Power BI Desktop</b>
 - <b>Atlassian</b>
-<h2>Visual Element</h2>
-
-<p align="center">
-: <br/ >
+<br />
+<br />
 
 <h2>Ticketing Boord and Status: </h2>
 <b>This visual present status of progress of the conducted tickets, this help keep track of the of the implemented duties and staff to have resilience keep constant high perfomance working effective toward the deadline while colaborating with team.</b>
