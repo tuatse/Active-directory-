@@ -32,7 +32,7 @@ These Project are to establish the end-to-end ISMS standard and governing of Org
 <br>
 - <b>Foundation Document For SOA</b>
 <br>
-<h2>Risk Risual Dashboard</h2>
+<h2>Risk Visual Dashboard</h2>
 - <b>Risk Management</b>
 <br>
 <h2>Task Monitoring Ticketing (Jira)</h2>
