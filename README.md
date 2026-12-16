@@ -56,7 +56,7 @@ Ticketng Boord and Stutus: <br/>
 <br />
 <br />
 Orgazational groups:  <br/>
-<img src=""/>
+<img src="https://github.com/tuatse/Active-directory-/blob/9f3927b6a0a5e99ddbeb30a8ac5a47ccae78d8e8/JIra%20Teams%20.png"/>
 <br />
 <br />
 Data visual:  <br/>
