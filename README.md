@@ -21,11 +21,12 @@ These Project are to establish the end-to-end ISMS standard and governing of Org
 - <b></b>
 
 <h2>SOA Statement of Applicability</h2>
+- <b>https://d.docs.live.net/af641f9a61c7e68b/Documents/SOA%20(Statement%20of%20Applicablility).xlsx</b>
 <br>
 <h2>Risk Risual Dashboard</h2>
 <br>
 <h2>Task Monitoring Ticketing (Jira)</h2>
-
+- <b>https://mogolatshepo302-1794073930027.atlassian.net/jira/software/projects/KAN/list?jql=project+%3D+KAN+ORDER+BY+cf%5B10019%5D+ASC</b>
 <br>
 <h2>Environments Used </h2>
 
