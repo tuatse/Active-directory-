@@ -17,16 +17,28 @@ These Project are to establish the end-to-end ISMS standard and governing of Org
 - <b>Mitra Att&ck</b>
 
 <h2>Governance Policy and Document </h2>
-- <b>https://d.docs.live.net/AF641F9A61C7E68B/Documents/GV-Cross%20%20Mappong.xlsx</b> 
-- <b></b>
-
+- <b>Cross-Mapping:https://d.docs.live.net/AF641F9A61C7E68B/Documents/GV-Cross%20%20Mappong.xlsx</b> 
+<br>
+- <b>Context Document</b>
+<br>
+- <b>Executive Risk Policy</b>
+<br>
+- <b>Governance Policy
+ 
 <h2>SOA Statement of Applicability</h2>
-- <b>https://d.docs.live.net/af641f9a61c7e68b/Documents/SOA%20(Statement%20of%20Applicablility).xlsx</b>
+- <b>SOA:https://d.docs.live.net/af641f9a61c7e68b/Documents/SOA%20(Statement%20of%20Applicablility).xlsx</b>
+<br>
+- <b>Top Level Policy</b>
+<br>
+- <b>Foundation Document For SOA</b>
 <br>
 <h2>Risk Risual Dashboard</h2>
+- <b>Risk Management</b>
 <br>
 <h2>Task Monitoring Ticketing (Jira)</h2>
 - <b>https://mogolatshepo302-1794073930027.atlassian.net/jira/software/projects/KAN/list?jql=project+%3D+KAN+ORDER+BY+cf%5B10019%5D+ASC</b>
+<br>
+- <b>GRC & Remidation</b>
 <br>
 <h2>Environments Used </h2>
 
