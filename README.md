@@ -1,49 +1,60 @@
-h1>JWipe - Disk Sanitization</h1>
 
- ## Project 
+
+<h1>Institutional-Stewardship</h1>
 
 <h2>Description</h2>
-These Project are a establish the end-to-end ISMS standard and governing of Organization 
+These Project are to establish the end-to-end ISMS standard and governing of Organization, optimizing vulnerable areas and implementing sophisticated controls to mitigate cyber-threats harming organization combined with multi-framework and legal principles. By conducting Power Bi dashboard to present visual of current status of organization, Jira ticketing for Task control and reporting to high sectors within the organization to address what must be completed within a fixed period, policies and Documents for governing the panel to an optimum interest of C-Suite and Board committee including Risk methodology and management with Cross-mapping of controls.
 <br />
 
+<h2>Safegaud controls, Statue and Standard</h2>
 
-<h2>Languages and Utilities Used</h2>
+- <b>ISO/IEC27001</b>
+- <b>SOC 2 Trust Service Criteria</b>
+- <b>NIST 2.0 CFS Cybersecurity Framework</b>
+- <b>PCI-DSS</b>
+- <b>GDPR</b>
+- <b>CIS Control v8</b>
+- <b>Mitra Att&ck</b>
 
-- <b>PowerShell</b> 
-- <b>Diskpart</b>
+<h2>Governance Policy and Document </h2>
+- <b></b> 
+- <b></b>
 
+<h2>SOA Statement of Applicability</h2>
+<br>
+<h2>Risk Risual Dashboard</h2>
+<br>
+<h2>Task Monitoring Ticketing (Jira)</h2>
+
+<br>
 <h2>Environments Used </h2>
 
 - <b>Microsoft Excel</b> 
--<b>Microsoft Word</b>
-<h2>Mircosoft Word</h2>
+- <b>Microsoft Word</b>
+- <b>Power BI Desktop</b>
+- <b>Atlassian</b>
+<h2>Visual Element</h2>
 
 <p align="center">
-Launch the utility: <br/>
+: <br/>
+
+Ticketng Boord and Stutus: <br/>
 <img src=""/>
 <br />
 <br />
-Select the disk:  <br/>
+Orgazational groups:  <br/>
 <img src=""/>
 <br />
 <br />
-Enter the number of passes: <br/>
+Data visual:  <br/>
 <img src=""/>
 <br />
 <br />
-Confirm your selection:  <br/>
+:  <br/>
 <img src=""/>
 <br />
 <br />
-Wait for process to complete (may take some time):  <br/>
-<img src=""/>
-<br />
-<br />
-Sanitization complete:  <br/>
-<img src=""/>
-<br />
-<br />
-Observe the wiped disk:  <br/>
+Cross-Mapping:  <br/>
 <img src=""/>
 </p>
 
