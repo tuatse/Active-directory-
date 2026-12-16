@@ -60,7 +60,7 @@ Orgazational groups:  <br/>
 <br />
 <br />
 Data visual:  <br/>
-<img src=""/>
+<img src="https://github.com/tuatse/Active-directory-/blob/9c491269b93f62d891942a1782e703ff794231cb/Screenshot%202026-12-12%20185220.png"/>
 <br />
 <br />
 :  <br/>
