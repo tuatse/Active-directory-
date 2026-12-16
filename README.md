@@ -49,26 +49,29 @@ These Project are to establish the end-to-end ISMS standard and governing of Org
 <h2>Visual Element</h2>
 
 <p align="center">
-: <br/>
+: <br/ >
 
-Ticketng Boord and Stutus: <br/>
+<h2>Ticketing Boord and Status: </h2>
+<b>This visual present status of progress of the conducted tickets, this help keep track of the of the implemented duties and staff to have resilience keep constant high perfomance working effective toward the deadline while colaborating with team.</b>
+ <br />
+ <br />
 <img src="https://github.com/tuatse/Active-directory-/blob/0d9308b25afdb344d6c42ac2e638f5653ec70b08/jira%20sceenshots%20.png"/>
 <br />
 <br />
-Orgazational groups:  <br/>
+<h2>>Orgazational groups:</h2>
+<b>This illustrates 2 groups where the C-Suite are the decision makers of the program and have their personalized group whereas they can still oversea progress in the Payflow internal and security operation panel an implement tasks.</b>
+<br />
+<br />
 <img src="https://github.com/tuatse/Active-directory-/blob/9f3927b6a0a5e99ddbeb30a8ac5a47ccae78d8e8/JIra%20Teams%20.png"/>
 <br />
 <br />
-Data visual:  <br/>
+<h2>Data visual: </h2>
+<b>The data visual present status of the risk level and its criticality towards organization. The bar charts present the inherent and residual risk displaying how much risk still requires to be mitigated ,while the neighbor charts to the right establishes the amount of obtained risk and providing levels of position from current standpoint the organization needs to assess</b>
+<br />
+<br />
 <img src="https://github.com/tuatse/Active-directory-/blob/9c491269b93f62d891942a1782e703ff794231cb/Screenshot%202026-12-12%20185220.png"/>
 <br />
-<br />
-:  <br/>
-<img src=""/>
-<br />
-<br />
-Cross-Mapping:  <br/>
-<img src=""/>
+
 </p>
 
 <!--
