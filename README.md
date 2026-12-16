@@ -52,7 +52,7 @@ These Project are to establish the end-to-end ISMS standard and governing of Org
 : <br/>
 
 Ticketng Boord and Stutus: <br/>
-<img src=""/>
+<img src="https://github.com/tuatse/Active-directory-/blob/0d9308b25afdb344d6c42ac2e638f5653ec70b08/jira%20sceenshots%20.png"/>
 <br />
 <br />
 Orgazational groups:  <br/>
