@@ -1,82 +1,241 @@
- <!DOCTYPE html>
+   <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GRC & Risk Management Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRC &amp; Risk Management Portfolio</title>
   <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --border: #e2e8f0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 850px;
-      margin: 40px auto;
-      padding: 0 20px;
+      background-color: var(--bg);
+      color: var(--text);
       line-height: 1.6;
-      color: #24292f;
+      padding: 2rem 1rem;
     }
-    h1 { border-bottom: 2px solid #d0d7de; padding-bottom: 10px; }
-    h2 { margin-top: 30px; color: #0969da; }
-    ul { list-style-type: none; padding: 0; }
-    li {
-      background: #f6f8fa;
-      margin: 8px 0;
-      padding: 12px 16px;
-      border: 1px solid #d0d7de;
-      border-radius: 6px;
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
     }
-    a { text-decoration: none; color: #0969da; font-weight: 600; }
-    a:hover { text-decoration: underline; }
+    header {
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    header h1 {
+      font-size: 1.85rem;
+      margin-bottom: 0.4rem;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    section {
+      margin-bottom: 2rem;
+    }
+    section h2 {
+      font-size: 1.15rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 0.9rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: box-shadow 0.15s ease;
+    }
+    .card:hover {
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    }
     .badge {
-      font-size: 0.8em;
-      background: #ddf4ff;
-      color: #0969da;
-      padding: 2px 8px;
-      border-radius: 12px;
-      margin-left: 8px;
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      background: #eff6ff;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      width: fit-content;
     }
-    .gallery img {
-      max-width: 100%;
-      border: 1px solid #d0d7de;
-      border-radius: 6px;
-      margin-top: 10px;
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+    }
+    .card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .card a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
     }
   </style>
 </head>
 <body>
+  <div class="container">
+    <header>
+      <h1>Governance, Risk &amp; Compliance (GRC) Portfolio</h1>
+      <p>Policy documentation, risk registers, Statement of Applicability, reporting dashboards, and operational workflows.</p>
+    </header>
 
-  <h1>GRC & Risk Management Portfolio</h1>
-  <p>Governance frameworks, risk registers, Statement of Applicability (SOA), and reporting artifacts.</p>
+    <section>
+      <h2>Governance &amp; Policy Documents</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <span class="badge">PDF Policy</span>
+            <h3>Top Level Policy</h3>
+            <p>Overarching information security and governance policy baseline.</p>
+          </div>
+          <a href="./Top%20level%20policy.pdf" target="_blank">View Document &rarr;</a>
+        </div>
 
-  <h2>Governance & Policy Documents</h2>
-  <ul>
-    <li><a href="Top%20level%20policy.docx">Top Level Policy</a> <span class="badge">DOCX</span></li>
-    <li><a href="Context%20Document%20GRC.docx">Context Document GRC</a> <span class="badge">DOCX</span></li>
-    <li><a href="Executive%20Risk%20Report%20policy.docx">Executive Risk Report Policy</a> <span class="badge">DOCX</span></li>
-    <li><a href="Foundation%20document%20for%20SOA.docx">Foundation Document for SOA</a> <span class="badge">DOCX</span></li>
-    <li><a href="Governance%20(AutoRecovered).docx">Governance Document</a> <span class="badge">DOCX</span></li>
-  </ul>
+        <div class="card">
+          <div>
+            <span class="badge">PDF Governance</span>
+            <h3>Governance Framework</h3>
+            <p>Core governance structure, roles, and oversight documentation.</p>
+          </div>
+          <a href="./Governance%20(AutoRecovered).pdf" target="_blank">View Document &rarr;</a>
+        </div>
 
-  <h2>Risk Registers & Compliance Mapping</h2>
-  <ul>
-    <li><a href="Risk%20Management.xlsx">Risk Management Register</a> <span class="badge">XLSX</span></li>
-    <li><a href="SOA-(Statement%20of%20Applicability).xlsx">Statement of Applicability (SOA)</a> <span class="badge">XLSX</span></li>
-  </ul>
+        <div class="card">
+          <div>
+            <span class="badge">PDF Context</span>
+            <h3>Context Document GRC</h3>
+            <p>Organizational context, scope, and internal/external stakeholder requirements.</p>
+          </div>
+          <a href="./Context%20Document%20GRC.pdf" target="_blank">View Document &rarr;</a>
+        </div>
 
-  <h2>Dashboards & Workflow Evidence</h2>
-  <ul>
-    <li><a href="Risk%20Presentation%20Dashboard.pbix">Risk Presentation Dashboard</a> <span class="badge">PBIX</span></li>
-  </ul>
+        <div class="card">
+          <div>
+            <span class="badge">PDF Foundation</span>
+            <h3>Foundation Document for SoA</h3>
+            <p>Methodology and justification criteria supporting the Statement of Applicability.</p>
+          </div>
+          <a href="./Foundation%20document%20for%20SOA.pdf" target="_blank">View Document &rarr;</a>
+        </div>
 
-  <div class="gallery">
-    <h3>Jira & Project Screenshots</h3>
-    <p><strong>Jira Teams Overview</strong></p>
-    <img src="JIra%20Teams%20.png" alt="Jira Teams Overview">
+        <div class="card">
+          <div>
+            <span class="badge">PDF Executive</span>
+            <h3>Executive Risk Report Policy</h3>
+            <p>Guidelines and reporting structure for communicating risk to leadership.</p>
+          </div>
+          <a href="./Executive%20Risk%20Report%20policy.pdf" target="_blank">View Document &rarr;</a>
+        </div>
+      </div>
+    </section>
 
-    <p><strong>Jira Workflow Screenshots</strong></p>
-    <img src="jira%20sceenshots%20.png" alt="Jira Workflow Screenshot">
+    <section>
+      <h2>Risk Registers &amp; Dashboards</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <span class="badge">Excel (.xlsx)</span>
+            <h3>Risk Management Register</h3>
+            <p>Risk identification, scoring methodology, treatment plans, and residual risk tracking.</p>
+          </div>
+          <a href="./Risk%20Management.xlsx" download>Download Workbook &rarr;</a>
+        </div>
 
-    <p><strong>Additional Evidence</strong></p>
-    <img src="Screenshot%202026-12-12%20185220.png" alt="Project Screenshot">
+        <div class="card">
+          <div>
+            <span class="badge">Excel (.xlsx)</span>
+            <h3>Statement of Applicability (SoA)</h3>
+            <p>Control applicability mapping, implementation status, and exclusion justifications.</p>
+          </div>
+          <a href="./SOA-(Statement%20of%20Applicability).xlsx" download>Download Workbook &rarr;</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="badge">Power BI (.pbix)</span>
+            <h3>Risk Presentation Dashboard</h3>
+            <p>Interactive Power BI report visualizing risk exposure and compliance metrics.</p>
+          </div>
+          <a href="./Risk%20Presentation%20Dashboard.pbix" download>Download Dashboard &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Operational Workflows &amp; Evidence</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <span class="badge">PNG Screenshot</span>
+            <h3>Jira &amp; Teams Integration</h3>
+            <p>Workflow evidence showing ticket routing and team collaboration alerts.</p>
+          </div>
+          <a href="./Jira%20Teams%20.png" target="_blank">View Screenshot &rarr;</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="badge">PNG Screenshot</span>
+            <h3>Jira Ticketing Workflow</h3>
+            <p>Remediation tracking and issue management board view.</p>
+          </div>
+          <a href="./jira%20sceenshots%20.png" target="_blank">View Screenshot &rarr;</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="badge">PNG Screenshot</span>
+            <h3>Dashboard / System Capture</h3>
+            <p>Additional visual evidence from the GRC reporting environment.</p>
+          </div>
+          <a href="./Screenshot%202026-12-12%20185220.png" target="_blank">View Screenshot &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Hosted via GitHub Pages &bull; <a href="https://github.com/tuatse/Active-directory-" target="_blank" style="color: inherit;">View Source Repository</a></p>
+    </footer>
   </div>
-
 </body>
 </html>
